@@ -1,0 +1,663 @@
+Date,Category,Description,Amount,Payment_Method,Type,Month,Month_Number,Weekday,Day
+2025-09-28,Health,Checkup,1060,Credit Card,Expense,September,9,Sunday,28
+2025-04-13,Education,Books,3392,Cash,Expense,April,4,Sunday,13
+2025-03-29,Rent,Monthly Rent,13426,Net Banking,Expense,March,3,Saturday,29
+2025-05-30,Shopping,Electronics,630,Net Banking,Expense,May,5,Friday,30
+2025-07-11,Travel,Fuel,2933,Debit Card,Expense,July,7,Friday,11
+2025-11-10,Bills,Electricity,4955,Net Banking,Expense,November,11,Monday,10
+2025-02-28,Shopping,Clothes,974,Cash,Expense,February,2,Friday,28
+2025-09-28,Education,Exam Fees,3047,Credit Card,Expense,September,9,Sunday,28
+2025-11-16,Shopping,Accessories,1767,Upi,Expense,November,11,Sunday,16
+2025-11-03,Rent,Monthly Rent,12556,Net Banking,Expense,November,11,Monday,3
+2025-11-12,Food,Groceries,700,Cash,Expense,November,11,Wednesday,12
+2025-12-06,Travel,Uber,2692,Debit Card,Expense,December,12,Saturday,6
+2025-09-21,Health,Checkup,1678,Credit Card,Expense,September,9,Sunday,21
+2025-02-19,Entertainment,Netflix,2105,Debit Card,Expense,February,2,Wednesday,19
+2025-07-10,Travel,Train,1580,Cash,Expense,July,7,Thursday,10
+2025-07-21,Travel,Fuel,241,Debit Card,Expense,July,7,Monday,21
+2025-09-28,Entertainment,Concert,965,Debit Card,Expense,September,9,Sunday,28
+2025-02-22,Food,Snacks,437,Cash,Expense,February,2,Saturday,22
+2025-02-10,Food,Restaurant,2335,Net Banking,Expense,February,2,Monday,10
+2025-12-11,Health,Medicine,264,Upi,Expense,December,12,Thursday,11
+2025-05-16,Education,Books,2327,Credit Card,Expense,May,5,Friday,16
+2025-06-12,Rent,Monthly Rent,15736,Credit Card,Expense,June,6,Thursday,12
+2025-08-19,Food,Cafe,1896,Cash,Expense,August,8,Tuesday,19
+2025-07-20,Food,Restaurant,2282,Debit Card,Expense,July,7,Sunday,20
+2025-03-03,Travel,Uber,582,Net Banking,Expense,March,3,Monday,3
+2025-12-26,Rent,Monthly Rent,11731,Credit Card,Expense,December,12,Friday,26
+2025-08-15,Rent,Monthly Rent,14056,Net Banking,Expense,August,8,Friday,15
+2025-09-14,Health,Doctor Visit,2890,Net Banking,Expense,September,9,Sunday,14
+2025-07-26,Travel,Bus,472,Cash,Expense,July,7,Saturday,26
+2025-06-28,Travel,Fuel,1564,Upi,Expense,June,6,Saturday,28
+2025-08-10,Shopping,Clothes,4691,Net Banking,Expense,August,8,Sunday,10
+2025-06-20,Health,Gym,1878,Net Banking,Expense,June,6,Friday,20
+2025-11-23,Shopping,Clothes,5779,Credit Card,Expense,November,11,Sunday,23
+2025-10-11,Rent,Monthly Rent,12157,Cash,Expense,October,10,Saturday,11
+2025-05-14,Travel,Metro,1677,Debit Card,Expense,May,5,Wednesday,14
+2025-12-06,Shopping,Electronics,4127,Credit Card,Expense,December,12,Saturday,6
+2025-12-14,Education,Online Course,2338,Upi,Expense,December,12,Sunday,14
+2025-05-01,Health,Doctor Visit,1506,Debit Card,Expense,May,5,Thursday,1
+2025-12-25,Bills,Electricity,1682,Credit Card,Expense,December,12,Thursday,25
+2025-06-21,Food,Snacks,1357,Credit Card,Expense,June,6,Saturday,21
+2025-08-21,Entertainment,Gaming,1781,Debit Card,Expense,August,8,Thursday,21
+2025-09-25,Food,Pizza,663,Cash,Expense,September,9,Thursday,25
+2025-04-11,Rent,Monthly Rent,16280,Upi,Expense,April,4,Friday,11
+2025-04-23,Education,Books,998,Cash,Expense,April,4,Wednesday,23
+2025-12-09,Travel,Fuel,1669,Net Banking,Expense,December,12,Tuesday,9
+2025-05-06,Education,Books,3774,Cash,Expense,May,5,Tuesday,6
+2025-06-09,Bills,Water Bill,3177,Debit Card,Expense,June,6,Monday,9
+2025-05-03,Health,Gym,3455,Upi,Expense,May,5,Saturday,3
+2025-11-21,Health,Doctor Visit,2527,Debit Card,Expense,November,11,Friday,21
+2025-05-24,Travel,Bus,2879,Upi,Expense,May,5,Saturday,24
+2025-11-22,Food,Restaurant,286,Net Banking,Expense,November,11,Saturday,22
+2025-09-09,Rent,Monthly Rent,9659,Credit Card,Expense,September,9,Tuesday,9
+2025-05-27,Shopping,Accessories,1869,Debit Card,Expense,May,5,Tuesday,27
+2025-05-08,Education,Stationery,2143,Cash,Expense,May,5,Thursday,8
+2025-05-31,Education,Books,2102,Cash,Expense,May,5,Saturday,31
+2025-09-09,Rent,Monthly Rent,9262,Cash,Expense,September,9,Tuesday,9
+2025-01-02,Education,Books,3943,Upi,Expense,January,1,Thursday,2
+2025-02-06,Education,Online Course,4023,Credit Card,Expense,February,2,Thursday,6
+2025-05-27,Health,Medicine,3370,Credit Card,Expense,May,5,Tuesday,27
+2025-04-30,Shopping,Electronics,6697,Upi,Expense,April,4,Wednesday,30
+2025-04-23,Education,Exam Fees,4982,Debit Card,Expense,April,4,Wednesday,23
+2025-08-15,Entertainment,Gaming,403,Upi,Expense,August,8,Friday,15
+2025-12-15,Rent,Monthly Rent,11200,Cash,Expense,December,12,Monday,15
+2025-07-13,Education,Online Course,4733,Credit Card,Expense,July,7,Sunday,13
+2025-06-10,Education,Books,4367,Debit Card,Expense,June,6,Tuesday,10
+2025-05-15,Food,Snacks,915,Credit Card,Expense,May,5,Thursday,15
+2025-01-22,Food,Pizza,559,Net Banking,Expense,January,1,Wednesday,22
+2025-09-21,Rent,Monthly Rent,19677,Credit Card,Expense,September,9,Sunday,21
+2025-10-04,Rent,Monthly Rent,9225,Upi,Expense,October,10,Saturday,4
+2025-11-13,Shopping,Accessories,1459,Credit Card,Expense,November,11,Thursday,13
+2025-02-18,Shopping,Accessories,5811,Upi,Expense,February,2,Tuesday,18
+2025-02-15,Shopping,Electronics,2705,Net Banking,Expense,February,2,Saturday,15
+2025-02-06,Entertainment,Concert,1918,Net Banking,Expense,February,2,Thursday,6
+2025-04-09,Food,Snacks,706,Debit Card,Expense,April,4,Wednesday,9
+2025-09-10,Food,Restaurant,290,Net Banking,Expense,September,9,Wednesday,10
+2025-09-13,Education,Stationery,1484,Credit Card,Expense,September,9,Saturday,13
+2025-08-11,Education,Online Course,2116,Cash,Expense,August,8,Monday,11
+2025-06-23,Rent,Monthly Rent,10895,Cash,Expense,June,6,Monday,23
+2025-05-31,Education,Stationery,3201,Cash,Expense,May,5,Saturday,31
+2025-09-30,Health,Gym,2737,Upi,Expense,September,9,Tuesday,30
+2025-06-25,Food,Cafe,345,Net Banking,Expense,June,6,Wednesday,25
+2025-11-02,Travel,Train,1970,Upi,Expense,November,11,Sunday,2
+2025-11-09,Education,Books,5925,Debit Card,Expense,November,11,Sunday,9
+2025-09-21,Bills,Water Bill,2768,Debit Card,Expense,September,9,Sunday,21
+2025-05-23,Rent,Monthly Rent,15614,Debit Card,Expense,May,5,Friday,23
+2025-08-03,Travel,Train,1903,Credit Card,Expense,August,8,Sunday,3
+2025-07-09,Food,Groceries,674,Net Banking,Expense,July,7,Wednesday,9
+2025-12-08,Entertainment,Movie,2767,Upi,Expense,December,12,Monday,8
+2025-09-28,Shopping,Shoes,5433,Credit Card,Expense,September,9,Sunday,28
+2025-02-22,Shopping,Clothes,6907,Debit Card,Expense,February,2,Saturday,22
+2025-04-13,Shopping,Electronics,504,Debit Card,Expense,April,4,Sunday,13
+2025-12-16,Entertainment,Netflix,1141,Credit Card,Expense,December,12,Tuesday,16
+2025-05-04,Health,Checkup,4564,Cash,Expense,May,5,Sunday,4
+2025-04-30,Entertainment,Concert,806,Credit Card,Expense,April,4,Wednesday,30
+2025-12-12,Shopping,Shoes,6570,Net Banking,Expense,December,12,Friday,12
+2025-10-06,Travel,Metro,1933,Upi,Expense,October,10,Monday,6
+2025-02-27,Shopping,Clothes,2164,Cash,Expense,February,2,Thursday,27
+2025-05-06,Food,Groceries,1219,Upi,Expense,May,5,Tuesday,6
+2025-09-29,Education,Books,5292,Net Banking,Expense,September,9,Monday,29
+2025-03-10,Health,Checkup,1670,Net Banking,Expense,March,3,Monday,10
+2025-06-03,Health,Gym,3347,Credit Card,Expense,June,6,Tuesday,3
+2025-10-12,Bills,Internet,3144,Debit Card,Expense,October,10,Sunday,12
+2025-08-26,Bills,Mobile Recharge,2541,Debit Card,Expense,August,8,Tuesday,26
+2025-08-06,Bills,Water Bill,3359,Cash,Expense,August,8,Wednesday,6
+2025-04-10,Education,Books,4946,Upi,Expense,April,4,Thursday,10
+2025-01-23,Entertainment,Movie,506,Cash,Expense,January,1,Thursday,23
+2025-06-29,Travel,Metro,2929,Cash,Expense,June,6,Sunday,29
+2025-04-06,Travel,Bus,2569,Upi,Expense,April,4,Sunday,6
+2025-01-16,Education,Books,4911,Cash,Expense,January,1,Thursday,16
+2025-06-09,Food,Restaurant,995,Credit Card,Expense,June,6,Monday,9
+2025-06-27,Shopping,Electronics,2431,Credit Card,Expense,June,6,Friday,27
+2025-06-28,Shopping,Clothes,4500,Credit Card,Expense,June,6,Saturday,28
+2025-02-12,Bills,Water Bill,4313,Debit Card,Expense,February,2,Wednesday,12
+2025-04-05,Bills,Electricity,4507,Cash,Expense,April,4,Saturday,5
+2025-02-04,Bills,Mobile Recharge,1153,Upi,Expense,February,2,Tuesday,4
+2025-04-25,Travel,Metro,1705,Upi,Expense,April,4,Friday,25
+2025-04-24,Health,Checkup,1025,Net Banking,Expense,April,4,Thursday,24
+2025-08-05,Rent,Monthly Rent,9412,Net Banking,Expense,August,8,Tuesday,5
+2025-12-23,Bills,Electricity,1075,Upi,Expense,December,12,Tuesday,23
+2025-06-26,Education,Exam Fees,3086,Credit Card,Expense,June,6,Thursday,26
+2025-04-06,Education,Exam Fees,5373,Net Banking,Expense,April,4,Sunday,6
+2025-01-13,Shopping,Clothes,4266,Upi,Expense,January,1,Monday,13
+2025-10-13,Rent,Monthly Rent,13968,Upi,Expense,October,10,Monday,13
+2025-08-05,Food,Restaurant,2003,Net Banking,Expense,August,8,Tuesday,5
+2025-06-26,Rent,Monthly Rent,16186,Debit Card,Expense,June,6,Thursday,26
+2025-09-22,Shopping,Clothes,4671,Debit Card,Expense,September,9,Monday,22
+2025-05-24,Entertainment,Concert,1000,Net Banking,Expense,May,5,Saturday,24
+2025-01-25,Bills,Mobile Recharge,4891,Debit Card,Expense,January,1,Saturday,25
+2025-02-22,Rent,Monthly Rent,14588,Upi,Expense,February,2,Saturday,22
+2025-08-11,Health,Medicine,3182,Cash,Expense,August,8,Monday,11
+2025-08-23,Bills,Mobile Recharge,1132,Credit Card,Expense,August,8,Saturday,23
+2025-09-10,Travel,Fuel,1033,Net Banking,Expense,September,9,Wednesday,10
+2025-10-10,Education,Online Course,5812,Cash,Expense,October,10,Friday,10
+2025-06-14,Travel,Metro,2156,Credit Card,Expense,June,6,Saturday,14
+2025-11-17,Education,Exam Fees,1688,Debit Card,Expense,November,11,Monday,17
+2025-05-12,Food,Pizza,1424,Debit Card,Expense,May,5,Monday,12
+2025-12-30,Entertainment,Gaming,1960,Credit Card,Expense,December,12,Tuesday,30
+2025-05-06,Travel,Train,118,Credit Card,Expense,May,5,Tuesday,6
+2025-05-06,Bills,Electricity,1643,Cash,Expense,May,5,Tuesday,6
+2025-11-13,Shopping,Electronics,955,Upi,Expense,November,11,Thursday,13
+2025-12-14,Health,Medicine,2196,Upi,Expense,December,12,Sunday,14
+2025-11-08,Health,Checkup,3640,Upi,Expense,November,11,Saturday,8
+2025-02-27,Entertainment,Netflix,283,Debit Card,Expense,February,2,Thursday,27
+2025-10-30,Bills,Water Bill,2252,Net Banking,Expense,October,10,Thursday,30
+2025-07-22,Education,Online Course,3584,Debit Card,Expense,July,7,Tuesday,22
+2025-05-27,Bills,Water Bill,1650,Debit Card,Expense,May,5,Tuesday,27
+2025-08-21,Food,Groceries,2194,Upi,Expense,August,8,Thursday,21
+2025-02-23,Entertainment,Concert,1546,Credit Card,Expense,February,2,Sunday,23
+2025-11-26,Education,Stationery,5431,Debit Card,Expense,November,11,Wednesday,26
+2025-01-08,Education,Exam Fees,4768,Cash,Expense,January,1,Wednesday,8
+2025-05-16,Shopping,Electronics,4685,Cash,Expense,May,5,Friday,16
+2025-08-08,Shopping,Shoes,1039,Net Banking,Expense,August,8,Friday,8
+2025-05-25,Food,Restaurant,2046,Upi,Expense,May,5,Sunday,25
+2025-02-15,Food,Snacks,1024,Credit Card,Expense,February,2,Saturday,15
+2025-07-16,Bills,Internet,655,Upi,Expense,July,7,Wednesday,16
+2025-10-13,Travel,Train,2951,Cash,Expense,October,10,Monday,13
+2025-04-29,Rent,Monthly Rent,14124,Upi,Expense,April,4,Tuesday,29
+2025-08-12,Entertainment,Netflix,2343,Upi,Expense,August,8,Tuesday,12
+2025-03-04,Rent,Monthly Rent,16449,Upi,Expense,March,3,Tuesday,4
+2025-06-26,Entertainment,Concert,2992,Net Banking,Expense,June,6,Thursday,26
+2025-04-09,Food,Groceries,2252,Upi,Expense,April,4,Wednesday,9
+2025-07-16,Bills,Water Bill,4971,Net Banking,Expense,July,7,Wednesday,16
+2025-01-23,Entertainment,Concert,1610,Net Banking,Expense,January,1,Thursday,23
+2025-05-25,Bills,Electricity,4578,Net Banking,Expense,May,5,Sunday,25
+2025-01-01,Entertainment,Netflix,2051,Credit Card,Expense,January,1,Wednesday,1
+2025-10-15,Bills,Electricity,4944,Cash,Expense,October,10,Wednesday,15
+2025-06-03,Shopping,Accessories,2074,Cash,Expense,June,6,Tuesday,3
+2025-02-23,Travel,Bus,347,Debit Card,Expense,February,2,Sunday,23
+2025-04-22,Bills,Internet,2248,Net Banking,Expense,April,4,Tuesday,22
+2025-04-13,Bills,Internet,2522,Debit Card,Expense,April,4,Sunday,13
+2025-12-04,Travel,Train,2225,Credit Card,Expense,December,12,Thursday,4
+2025-11-04,Rent,Monthly Rent,19209,Upi,Expense,November,11,Tuesday,4
+2025-12-01,Entertainment,Netflix,3181,Debit Card,Expense,December,12,Monday,1
+2025-02-20,Entertainment,Concert,3327,Upi,Expense,February,2,Thursday,20
+2025-07-03,Bills,Electricity,537,Upi,Expense,July,7,Thursday,3
+2025-03-10,Travel,Uber,1955,Cash,Expense,March,3,Monday,10
+2025-07-24,Entertainment,Netflix,1623,Credit Card,Expense,July,7,Thursday,24
+2025-04-21,Rent,Monthly Rent,10906,Upi,Expense,April,4,Monday,21
+2025-01-08,Health,Gym,3645,Debit Card,Expense,January,1,Wednesday,8
+2025-10-08,Education,Exam Fees,2019,Credit Card,Expense,October,10,Wednesday,8
+2025-04-03,Education,Stationery,966,Cash,Expense,April,4,Thursday,3
+2025-10-04,Bills,Internet,3522,Net Banking,Expense,October,10,Saturday,4
+2025-11-13,Travel,Fuel,761,Net Banking,Expense,November,11,Thursday,13
+2025-08-21,Entertainment,Netflix,2842,Debit Card,Expense,August,8,Thursday,21
+2025-03-19,Travel,Train,2048,Cash,Expense,March,3,Wednesday,19
+2025-02-16,Bills,Mobile Recharge,2696,Upi,Expense,February,2,Sunday,16
+2025-12-16,Entertainment,Concert,1229,Credit Card,Expense,December,12,Tuesday,16
+2025-12-03,Health,Checkup,3844,Cash,Expense,December,12,Wednesday,3
+2025-04-23,Shopping,Clothes,2555,Credit Card,Expense,April,4,Wednesday,23
+2025-10-30,Bills,Water Bill,3166,Cash,Expense,October,10,Thursday,30
+2025-08-04,Shopping,Accessories,2625,Cash,Expense,August,8,Monday,4
+2025-08-26,Bills,Internet,2046,Credit Card,Expense,August,8,Tuesday,26
+2025-10-21,Health,Checkup,3545,Credit Card,Expense,October,10,Tuesday,21
+2025-07-11,Rent,Monthly Rent,12086,Upi,Expense,July,7,Friday,11
+2025-07-21,Health,Medicine,2275,Upi,Expense,July,7,Monday,21
+2025-10-27,Food,Groceries,225,Upi,Expense,October,10,Monday,27
+2025-03-09,Food,Snacks,2172,Cash,Expense,March,3,Sunday,9
+2025-04-19,Rent,Monthly Rent,9232,Cash,Expense,April,4,Saturday,19
+2025-02-03,Health,Checkup,4406,Upi,Expense,February,2,Monday,3
+2025-04-11,Shopping,Accessories,2972,Debit Card,Expense,April,4,Friday,11
+2025-11-11,Travel,Train,2055,Net Banking,Expense,November,11,Tuesday,11
+2025-05-30,Entertainment,Netflix,1462,Net Banking,Expense,May,5,Friday,30
+2025-04-22,Entertainment,Movie,1676,Debit Card,Expense,April,4,Tuesday,22
+2025-04-05,Entertainment,Concert,2547,Upi,Expense,April,4,Saturday,5
+2025-01-31,Health,Gym,442,Net Banking,Expense,January,1,Friday,31
+2025-01-06,Shopping,Electronics,5842,Cash,Expense,January,1,Monday,6
+2025-01-04,Shopping,Electronics,4670,Upi,Expense,January,1,Saturday,4
+2025-03-03,Entertainment,Gaming,2171,Upi,Expense,March,3,Monday,3
+2025-01-26,Travel,Bus,1495,Credit Card,Expense,January,1,Sunday,26
+2025-11-20,Bills,Water Bill,1541,Credit Card,Expense,November,11,Thursday,20
+2025-04-23,Shopping,Clothes,5127,Debit Card,Expense,April,4,Wednesday,23
+2025-11-16,Health,Medicine,4949,Net Banking,Expense,November,11,Sunday,16
+2025-09-16,Entertainment,Concert,3042,Upi,Expense,September,9,Tuesday,16
+2025-01-10,Entertainment,Movie,2189,Net Banking,Expense,January,1,Friday,10
+2025-01-13,Health,Doctor Visit,2419,Cash,Expense,January,1,Monday,13
+2025-04-11,Shopping,Clothes,1842,Upi,Expense,April,4,Friday,11
+2025-02-07,Food,Pizza,2094,Credit Card,Expense,February,2,Friday,7
+2025-11-14,Entertainment,Concert,1754,Debit Card,Expense,November,11,Friday,14
+2025-05-17,Shopping,Shoes,4929,Cash,Expense,May,5,Saturday,17
+2025-01-01,Shopping,Accessories,2070,Debit Card,Expense,January,1,Wednesday,1
+2025-12-27,Education,Books,4150,Net Banking,Expense,December,12,Saturday,27
+2025-10-18,Entertainment,Gaming,2995,Net Banking,Expense,October,10,Saturday,18
+2025-03-19,Bills,Electricity,3298,Cash,Expense,March,3,Wednesday,19
+2025-08-25,Entertainment,Gaming,750,Cash,Expense,August,8,Monday,25
+2025-11-24,Food,Groceries,2443,Credit Card,Expense,November,11,Monday,24
+2025-06-02,Bills,Internet,2590,Upi,Expense,June,6,Monday,2
+2025-11-05,Food,Groceries,2097,Credit Card,Expense,November,11,Wednesday,5
+2025-05-14,Health,Gym,397,Credit Card,Expense,May,5,Wednesday,14
+2025-08-19,Health,Gym,2235,Credit Card,Expense,August,8,Tuesday,19
+2025-04-07,Shopping,Clothes,3097,Net Banking,Expense,April,4,Monday,7
+2025-10-16,Bills,Mobile Recharge,1350,Debit Card,Expense,October,10,Thursday,16
+2025-05-03,Entertainment,Movie,666,Cash,Expense,May,5,Saturday,3
+2025-08-16,Food,Snacks,914,Net Banking,Expense,August,8,Saturday,16
+2025-05-16,Education,Exam Fees,3528,Net Banking,Expense,May,5,Friday,16
+2025-11-28,Bills,Mobile Recharge,2771,Net Banking,Expense,November,11,Friday,28
+2025-04-25,Travel,Bus,174,Credit Card,Expense,April,4,Friday,25
+2025-10-26,Shopping,Electronics,1293,Credit Card,Expense,October,10,Sunday,26
+2025-09-11,Bills,Water Bill,4506,Cash,Expense,September,9,Thursday,11
+2025-07-19,Education,Online Course,3505,Cash,Expense,July,7,Saturday,19
+2025-08-06,Entertainment,Concert,2593,Net Banking,Expense,August,8,Wednesday,6
+2025-04-21,Education,Online Course,3581,Debit Card,Expense,April,4,Monday,21
+2025-12-22,Rent,Monthly Rent,12531,Debit Card,Expense,December,12,Monday,22
+2025-11-24,Bills,Water Bill,4276,Cash,Expense,November,11,Monday,24
+2025-02-20,Food,Restaurant,2028,Net Banking,Expense,February,2,Thursday,20
+2025-09-14,Entertainment,Gaming,2976,Net Banking,Expense,September,9,Sunday,14
+2025-07-01,Bills,Internet,2045,Upi,Expense,July,7,Tuesday,1
+2025-05-29,Food,Cafe,1035,Upi,Expense,May,5,Thursday,29
+2025-11-09,Bills,Electricity,601,Net Banking,Expense,November,11,Sunday,9
+2025-09-01,Travel,Uber,654,Upi,Expense,September,9,Monday,1
+2025-07-29,Travel,Bus,465,Credit Card,Expense,July,7,Tuesday,29
+2025-12-30,Travel,Bus,2767,Credit Card,Expense,December,12,Tuesday,30
+2025-06-01,Rent,Monthly Rent,10205,Upi,Expense,June,6,Sunday,1
+2025-12-10,Health,Checkup,3772,Upi,Expense,December,12,Wednesday,10
+2025-05-30,Food,Snacks,162,Cash,Expense,May,5,Friday,30
+2025-02-18,Shopping,Shoes,6088,Upi,Expense,February,2,Tuesday,18
+2025-05-28,Shopping,Clothes,1188,Debit Card,Expense,May,5,Wednesday,28
+2025-09-14,Health,Medicine,4622,Net Banking,Expense,September,9,Sunday,14
+2025-07-30,Entertainment,Concert,2632,Net Banking,Expense,July,7,Wednesday,30
+2025-10-13,Food,Snacks,1600,Credit Card,Expense,October,10,Monday,13
+2025-06-24,Travel,Uber,2717,Cash,Expense,June,6,Tuesday,24
+2025-04-24,Travel,Fuel,1216,Credit Card,Expense,April,4,Thursday,24
+2025-02-24,Health,Checkup,3535,Credit Card,Expense,February,2,Monday,24
+2025-06-11,Education,Online Course,1781,Debit Card,Expense,June,6,Wednesday,11
+2025-06-27,Food,Restaurant,1923,Net Banking,Expense,June,6,Friday,27
+2025-09-04,Education,Books,4708,Credit Card,Expense,September,9,Thursday,4
+2025-09-12,Education,Stationery,2790,Net Banking,Expense,September,9,Friday,12
+2025-08-17,Education,Online Course,3610,Credit Card,Expense,August,8,Sunday,17
+2025-04-02,Rent,Monthly Rent,16776,Cash,Expense,April,4,Wednesday,2
+2025-03-29,Rent,Monthly Rent,11143,Credit Card,Expense,March,3,Saturday,29
+2025-06-14,Education,Exam Fees,5919,Net Banking,Expense,June,6,Saturday,14
+2025-01-07,Entertainment,Concert,972,Cash,Expense,January,1,Tuesday,7
+2025-03-26,Health,Medicine,2398,Credit Card,Expense,March,3,Wednesday,26
+2025-02-05,Education,Books,1214,Net Banking,Expense,February,2,Wednesday,5
+2025-10-30,Shopping,Shoes,1013,Net Banking,Expense,October,10,Thursday,30
+2025-07-14,Shopping,Accessories,5341,Debit Card,Expense,July,7,Monday,14
+2025-09-13,Shopping,Clothes,1304,Upi,Expense,September,9,Saturday,13
+2025-12-08,Travel,Metro,1970,Debit Card,Expense,December,12,Monday,8
+2025-06-07,Education,Books,3061,Credit Card,Expense,June,6,Saturday,7
+2025-08-12,Entertainment,Concert,277,Upi,Expense,August,8,Tuesday,12
+2025-01-09,Travel,Bus,2653,Cash,Expense,January,1,Thursday,9
+2025-07-20,Bills,Electricity,3830,Credit Card,Expense,July,7,Sunday,20
+2025-01-29,Entertainment,Gaming,2863,Net Banking,Expense,January,1,Wednesday,29
+2025-11-22,Travel,Metro,154,Cash,Expense,November,11,Saturday,22
+2025-12-22,Education,Books,2389,Upi,Expense,December,12,Monday,22
+2025-06-14,Entertainment,Movie,3238,Upi,Expense,June,6,Saturday,14
+2025-03-28,Entertainment,Movie,737,Net Banking,Expense,March,3,Friday,28
+2025-11-09,Travel,Metro,2154,Credit Card,Expense,November,11,Sunday,9
+2025-06-22,Education,Online Course,754,Upi,Expense,June,6,Sunday,22
+2025-05-02,Travel,Metro,781,Cash,Expense,May,5,Friday,2
+2025-07-12,Shopping,Shoes,1886,Credit Card,Expense,July,7,Saturday,12
+2025-05-29,Bills,Water Bill,4524,Credit Card,Expense,May,5,Thursday,29
+2025-07-06,Education,Stationery,1436,Credit Card,Expense,July,7,Sunday,6
+2025-04-21,Entertainment,Movie,204,Net Banking,Expense,April,4,Monday,21
+2025-02-05,Education,Books,2085,Debit Card,Expense,February,2,Wednesday,5
+2025-09-01,Rent,Monthly Rent,10762,Credit Card,Expense,September,9,Monday,1
+2025-07-20,Food,Cafe,464,Cash,Expense,July,7,Sunday,20
+2025-07-20,Travel,Metro,2200,Upi,Expense,July,7,Sunday,20
+2025-04-14,Food,Pizza,160,Cash,Expense,April,4,Monday,14
+2025-08-17,Food,Cafe,230,Debit Card,Expense,August,8,Sunday,17
+2025-04-12,Shopping,Accessories,4049,Cash,Expense,April,4,Saturday,12
+2025-02-13,Shopping,Accessories,2136,Credit Card,Expense,February,2,Thursday,13
+2025-01-17,Rent,Monthly Rent,15960,Cash,Expense,January,1,Friday,17
+2025-11-14,Food,Pizza,111,Credit Card,Expense,November,11,Friday,14
+2025-03-22,Education,Stationery,3008,Net Banking,Expense,March,3,Saturday,22
+2025-07-19,Entertainment,Gaming,859,Upi,Expense,July,7,Saturday,19
+2025-05-23,Travel,Uber,1371,Credit Card,Expense,May,5,Friday,23
+2025-02-16,Travel,Uber,1641,Cash,Expense,February,2,Sunday,16
+2025-10-09,Education,Stationery,700,Net Banking,Expense,October,10,Thursday,9
+2025-09-27,Entertainment,Movie,540,Net Banking,Expense,September,9,Saturday,27
+2025-06-25,Health,Medicine,3130,Cash,Expense,June,6,Wednesday,25
+2025-03-23,Rent,Monthly Rent,10500,Debit Card,Expense,March,3,Sunday,23
+2025-04-13,Health,Gym,4697,Upi,Expense,April,4,Sunday,13
+2025-04-18,Entertainment,Concert,3373,Debit Card,Expense,April,4,Friday,18
+2025-10-20,Bills,Internet,530,Credit Card,Expense,October,10,Monday,20
+2025-12-30,Education,Online Course,4578,Upi,Expense,December,12,Tuesday,30
+2025-07-29,Shopping,Clothes,1420,Upi,Expense,July,7,Tuesday,29
+2025-04-18,Education,Books,5845,Cash,Expense,April,4,Friday,18
+2025-02-03,Health,Gym,3441,Credit Card,Expense,February,2,Monday,3
+2025-10-01,Health,Medicine,3412,Credit Card,Expense,October,10,Wednesday,1
+2025-10-29,Rent,Monthly Rent,16206,Debit Card,Expense,October,10,Wednesday,29
+2025-11-14,Bills,Internet,2432,Net Banking,Expense,November,11,Friday,14
+2025-08-24,Shopping,Clothes,771,Upi,Expense,August,8,Sunday,24
+2025-03-06,Travel,Uber,419,Upi,Expense,March,3,Thursday,6
+2025-06-07,Rent,Monthly Rent,10165,Cash,Expense,June,6,Saturday,7
+2025-10-20,Shopping,Shoes,6577,Upi,Expense,October,10,Monday,20
+2025-11-01,Education,Books,2932,Upi,Expense,November,11,Saturday,1
+2025-10-20,Education,Exam Fees,2534,Net Banking,Expense,October,10,Monday,20
+2025-11-15,Bills,Mobile Recharge,1206,Credit Card,Expense,November,11,Saturday,15
+2025-06-02,Entertainment,Netflix,2423,Debit Card,Expense,June,6,Monday,2
+2025-05-28,Shopping,Accessories,6203,Net Banking,Expense,May,5,Wednesday,28
+2025-08-31,Health,Doctor Visit,1084,Net Banking,Expense,August,8,Sunday,31
+2025-08-14,Entertainment,Movie,3328,Upi,Expense,August,8,Thursday,14
+2025-09-16,Travel,Uber,2880,Net Banking,Expense,September,9,Tuesday,16
+2025-06-26,Bills,Internet,1126,Upi,Expense,June,6,Thursday,26
+2025-08-29,Rent,Monthly Rent,10913,Net Banking,Expense,August,8,Friday,29
+2025-06-27,Rent,Monthly Rent,16657,Cash,Expense,June,6,Friday,27
+2025-01-03,Entertainment,Netflix,2413,Credit Card,Expense,January,1,Friday,3
+2025-03-30,Entertainment,Netflix,3341,Upi,Expense,March,3,Sunday,30
+2025-04-08,Shopping,Shoes,1880,Credit Card,Expense,April,4,Tuesday,8
+2025-01-29,Food,Cafe,1087,Upi,Expense,January,1,Wednesday,29
+2025-08-14,Rent,Monthly Rent,14016,Debit Card,Expense,August,8,Thursday,14
+2025-02-09,Travel,Uber,1566,Upi,Expense,February,2,Sunday,9
+2025-08-14,Bills,Mobile Recharge,1354,Debit Card,Expense,August,8,Thursday,14
+2025-06-25,Health,Doctor Visit,4172,Cash,Expense,June,6,Wednesday,25
+2025-10-11,Travel,Metro,1791,Net Banking,Expense,October,10,Saturday,11
+2025-10-28,Bills,Electricity,3511,Net Banking,Expense,October,10,Tuesday,28
+2025-11-19,Rent,Monthly Rent,11745,Cash,Expense,November,11,Wednesday,19
+2025-08-25,Education,Stationery,2296,Upi,Expense,August,8,Monday,25
+2025-12-02,Entertainment,Gaming,3368,Debit Card,Expense,December,12,Tuesday,2
+2025-09-26,Food,Cafe,1804,Credit Card,Expense,September,9,Friday,26
+2025-06-19,Bills,Electricity,2116,Debit Card,Expense,June,6,Thursday,19
+2025-07-07,Health,Gym,2669,Net Banking,Expense,July,7,Monday,7
+2025-11-10,Rent,Monthly Rent,9556,Upi,Expense,November,11,Monday,10
+2025-01-23,Rent,Monthly Rent,14150,Cash,Expense,January,1,Thursday,23
+2025-03-23,Travel,Bus,1654,Debit Card,Expense,March,3,Sunday,23
+2025-01-12,Travel,Metro,2092,Cash,Expense,January,1,Sunday,12
+2025-06-04,Education,Books,3417,Upi,Expense,June,6,Wednesday,4
+2025-08-11,Food,Pizza,459,Cash,Expense,August,8,Monday,11
+2025-11-22,Shopping,Electronics,5270,Credit Card,Expense,November,11,Saturday,22
+2025-08-21,Entertainment,Concert,735,Cash,Expense,August,8,Thursday,21
+2025-12-01,Health,Checkup,771,Net Banking,Expense,December,12,Monday,1
+2025-08-30,Bills,Internet,2287,Debit Card,Expense,August,8,Saturday,30
+2025-01-12,Rent,Monthly Rent,10040,Upi,Expense,January,1,Sunday,12
+2025-04-30,Travel,Uber,101,Credit Card,Expense,April,4,Wednesday,30
+2025-06-24,Travel,Train,783,Net Banking,Expense,June,6,Tuesday,24
+2025-08-15,Shopping,Electronics,1262,Debit Card,Expense,August,8,Friday,15
+2025-02-02,Bills,Water Bill,428,Credit Card,Expense,February,2,Sunday,2
+2025-08-14,Rent,Monthly Rent,18645,Net Banking,Expense,August,8,Thursday,14
+2025-09-28,Shopping,Clothes,538,Net Banking,Expense,September,9,Sunday,28
+2025-05-10,Bills,Mobile Recharge,2223,Debit Card,Expense,May,5,Saturday,10
+2025-07-14,Entertainment,Concert,1712,Upi,Expense,July,7,Monday,14
+2025-01-21,Entertainment,Gaming,1138,Net Banking,Expense,January,1,Tuesday,21
+2025-09-19,Rent,Monthly Rent,13179,Credit Card,Expense,September,9,Friday,19
+2025-09-14,Food,Snacks,1510,Cash,Expense,September,9,Sunday,14
+2025-06-11,Shopping,Shoes,4098,Net Banking,Expense,June,6,Wednesday,11
+2025-10-08,Rent,Monthly Rent,19047,Debit Card,Expense,October,10,Wednesday,8
+2025-01-27,Travel,Fuel,2335,Debit Card,Expense,January,1,Monday,27
+2025-04-03,Entertainment,Netflix,1830,Net Banking,Expense,April,4,Thursday,3
+2025-06-23,Education,Stationery,1350,Cash,Expense,June,6,Monday,23
+2025-06-30,Shopping,Accessories,4944,Debit Card,Expense,June,6,Monday,30
+2025-06-02,Travel,Bus,606,Upi,Expense,June,6,Monday,2
+2025-08-16,Entertainment,Gaming,2025,Upi,Expense,August,8,Saturday,16
+2025-11-15,Entertainment,Gaming,1166,Net Banking,Expense,November,11,Saturday,15
+2025-03-05,Bills,Internet,983,Net Banking,Expense,March,3,Wednesday,5
+2025-11-16,Food,Snacks,373,Cash,Expense,November,11,Sunday,16
+2025-06-15,Entertainment,Concert,756,Credit Card,Expense,June,6,Sunday,15
+2025-04-12,Bills,Electricity,2443,Upi,Expense,April,4,Saturday,12
+2025-06-28,Education,Stationery,513,Upi,Expense,June,6,Saturday,28
+2025-03-21,Food,Restaurant,1795,Debit Card,Expense,March,3,Friday,21
+2025-08-30,Shopping,Clothes,1213,Debit Card,Expense,August,8,Saturday,30
+2025-10-16,Food,Groceries,2372,Upi,Expense,October,10,Thursday,16
+2025-04-13,Bills,Internet,1317,Cash,Expense,April,4,Sunday,13
+2025-06-23,Entertainment,Concert,239,Cash,Expense,June,6,Monday,23
+2025-11-01,Travel,Train,185,Credit Card,Expense,November,11,Saturday,1
+2025-01-09,Bills,Mobile Recharge,1034,Upi,Expense,January,1,Thursday,9
+2025-02-10,Health,Gym,1639,Cash,Expense,February,2,Monday,10
+2025-06-27,Shopping,Electronics,4411,Debit Card,Expense,June,6,Friday,27
+2025-04-21,Entertainment,Gaming,1491,Credit Card,Expense,April,4,Monday,21
+2025-03-25,Health,Gym,658,Debit Card,Expense,March,3,Tuesday,25
+2025-01-03,Entertainment,Movie,171,Upi,Expense,January,1,Friday,3
+2025-01-12,Shopping,Shoes,4609,Debit Card,Expense,January,1,Sunday,12
+2025-05-02,Bills,Electricity,1666,Credit Card,Expense,May,5,Friday,2
+2025-06-22,Health,Doctor Visit,3627,Net Banking,Expense,June,6,Sunday,22
+2025-10-15,Health,Medicine,4990,Credit Card,Expense,October,10,Wednesday,15
+2025-07-30,Shopping,Shoes,2489,Net Banking,Expense,July,7,Wednesday,30
+2025-02-28,Education,Exam Fees,3220,Credit Card,Expense,February,2,Friday,28
+2025-02-04,Shopping,Shoes,1254,Net Banking,Expense,February,2,Tuesday,4
+2025-11-28,Bills,Internet,752,Upi,Expense,November,11,Friday,28
+2025-01-24,Entertainment,Netflix,308,Debit Card,Expense,January,1,Friday,24
+2025-12-30,Bills,Water Bill,3179,Debit Card,Expense,December,12,Tuesday,30
+2025-04-06,Shopping,Electronics,2212,Upi,Expense,April,4,Sunday,6
+2025-08-16,Shopping,Shoes,6131,Cash,Expense,August,8,Saturday,16
+2025-09-19,Health,Doctor Visit,3179,Cash,Expense,September,9,Friday,19
+2025-07-05,Rent,Monthly Rent,10394,Net Banking,Expense,July,7,Saturday,5
+2025-02-09,Shopping,Accessories,1029,Net Banking,Expense,February,2,Sunday,9
+2025-10-09,Health,Medicine,3114,Debit Card,Expense,October,10,Thursday,9
+2025-01-14,Education,Online Course,3669,Cash,Expense,January,1,Tuesday,14
+2025-02-10,Health,Medicine,4205,Debit Card,Expense,February,2,Monday,10
+2025-08-19,Bills,Mobile Recharge,413,Upi,Expense,August,8,Tuesday,19
+2025-11-22,Shopping,Shoes,4314,Upi,Expense,November,11,Saturday,22
+2025-01-28,Rent,Monthly Rent,19232,Cash,Expense,January,1,Tuesday,28
+2025-09-18,Rent,Monthly Rent,18444,Upi,Expense,September,9,Thursday,18
+2025-06-13,Education,Exam Fees,4323,Net Banking,Expense,June,6,Friday,13
+2025-01-10,Health,Gym,3666,Credit Card,Expense,January,1,Friday,10
+2025-04-03,Entertainment,Movie,2789,Cash,Expense,April,4,Thursday,3
+2025-09-14,Shopping,Shoes,3932,Net Banking,Expense,September,9,Sunday,14
+2025-01-01,Shopping,Electronics,6302,Upi,Expense,January,1,Wednesday,1
+2025-05-01,Education,Online Course,1607,Credit Card,Expense,May,5,Thursday,1
+2025-11-01,Bills,Mobile Recharge,2612,Upi,Expense,November,11,Saturday,1
+2025-07-26,Education,Exam Fees,2503,Debit Card,Expense,July,7,Saturday,26
+2025-11-30,Rent,Monthly Rent,9956,Cash,Expense,November,11,Sunday,30
+2025-10-09,Food,Snacks,1143,Net Banking,Expense,October,10,Thursday,9
+2025-09-02,Food,Cafe,297,Credit Card,Expense,September,9,Tuesday,2
+2025-06-28,Bills,Electricity,1408,Debit Card,Expense,June,6,Saturday,28
+2025-08-30,Travel,Fuel,2820,Credit Card,Expense,August,8,Saturday,30
+2025-08-05,Rent,Monthly Rent,9125,Cash,Expense,August,8,Tuesday,5
+2025-10-21,Bills,Electricity,3649,Debit Card,Expense,October,10,Tuesday,21
+2025-12-02,Health,Checkup,4603,Cash,Expense,December,12,Tuesday,2
+2025-01-08,Travel,Fuel,454,Cash,Expense,January,1,Wednesday,8
+2025-09-21,Bills,Electricity,1414,Net Banking,Expense,September,9,Sunday,21
+2025-03-27,Education,Online Course,4912,Cash,Expense,March,3,Thursday,27
+2025-04-24,Food,Groceries,2093,Cash,Expense,April,4,Thursday,24
+2025-08-20,Food,Groceries,402,Upi,Expense,August,8,Wednesday,20
+2025-12-11,Shopping,Accessories,2363,Debit Card,Expense,December,12,Thursday,11
+2025-05-22,Food,Pizza,1410,Net Banking,Expense,May,5,Thursday,22
+2025-03-31,Education,Books,2708,Debit Card,Expense,March,3,Monday,31
+2025-03-04,Travel,Train,783,Upi,Expense,March,3,Tuesday,4
+2025-06-25,Food,Pizza,1212,Net Banking,Expense,June,6,Wednesday,25
+2025-11-20,Food,Snacks,588,Cash,Expense,November,11,Thursday,20
+2025-05-12,Bills,Internet,4989,Credit Card,Expense,May,5,Monday,12
+2025-10-06,Entertainment,Movie,2594,Credit Card,Expense,October,10,Monday,6
+2025-12-10,Bills,Mobile Recharge,4112,Upi,Expense,December,12,Wednesday,10
+2025-07-18,Bills,Mobile Recharge,3547,Net Banking,Expense,July,7,Friday,18
+2025-04-03,Rent,Monthly Rent,11875,Upi,Expense,April,4,Thursday,3
+2025-10-18,Food,Pizza,835,Debit Card,Expense,October,10,Saturday,18
+2025-12-21,Entertainment,Movie,3488,Cash,Expense,December,12,Sunday,21
+2025-03-26,Travel,Uber,1106,Cash,Expense,March,3,Wednesday,26
+2025-04-27,Education,Exam Fees,5869,Net Banking,Expense,April,4,Sunday,27
+2025-05-13,Travel,Uber,91,Cash,Expense,May,5,Tuesday,13
+2025-10-27,Education,Books,3322,Debit Card,Expense,October,10,Monday,27
+2025-12-09,Health,Gym,1143,Cash,Expense,December,12,Tuesday,9
+2025-01-21,Shopping,Accessories,1504,Credit Card,Expense,January,1,Tuesday,21
+2025-04-27,Health,Checkup,2038,Debit Card,Expense,April,4,Sunday,27
+2025-02-20,Health,Medicine,914,Debit Card,Expense,February,2,Thursday,20
+2025-10-02,Bills,Electricity,4965,Cash,Expense,October,10,Thursday,2
+2025-02-21,Entertainment,Netflix,1113,Credit Card,Expense,February,2,Friday,21
+2025-06-07,Bills,Mobile Recharge,505,Cash,Expense,June,6,Saturday,7
+2025-05-12,Travel,Uber,2716,Cash,Expense,May,5,Monday,12
+2025-12-17,Food,Cafe,1386,Debit Card,Expense,December,12,Wednesday,17
+2025-03-12,Travel,Metro,2286,Upi,Expense,March,3,Wednesday,12
+2025-02-05,Travel,Metro,2425,Debit Card,Expense,February,2,Wednesday,5
+2025-11-06,Shopping,Shoes,2298,Upi,Expense,November,11,Thursday,6
+2025-12-28,Shopping,Electronics,2208,Credit Card,Expense,December,12,Sunday,28
+2025-08-02,Bills,Mobile Recharge,1700,Debit Card,Expense,August,8,Saturday,2
+2025-09-28,Food,Groceries,620,Cash,Expense,September,9,Sunday,28
+2025-06-19,Education,Online Course,1960,Upi,Expense,June,6,Thursday,19
+2025-03-09,Travel,Bus,1396,Cash,Expense,March,3,Sunday,9
+2025-03-01,Education,Stationery,3983,Cash,Expense,March,3,Saturday,1
+2025-06-13,Food,Groceries,1014,Cash,Expense,June,6,Friday,13
+2025-06-24,Food,Groceries,680,Upi,Expense,June,6,Tuesday,24
+2025-08-14,Rent,Monthly Rent,12179,Upi,Expense,August,8,Thursday,14
+2025-10-20,Health,Medicine,861,Credit Card,Expense,October,10,Monday,20
+2025-05-18,Shopping,Accessories,2046,Upi,Expense,May,5,Sunday,18
+2025-09-11,Entertainment,Netflix,2706,Upi,Expense,September,9,Thursday,11
+2025-03-26,Travel,Bus,342,Cash,Expense,March,3,Wednesday,26
+2025-05-05,Rent,Monthly Rent,18769,Upi,Expense,May,5,Monday,5
+2025-10-07,Food,Cafe,1098,Debit Card,Expense,October,10,Tuesday,7
+2025-08-06,Entertainment,Concert,1753,Cash,Expense,August,8,Wednesday,6
+2025-02-05,Education,Stationery,5401,Net Banking,Expense,February,2,Wednesday,5
+2025-03-14,Food,Restaurant,2022,Upi,Expense,March,3,Friday,14
+2025-07-15,Rent,Monthly Rent,14189,Net Banking,Expense,July,7,Tuesday,15
+2025-01-05,Food,Restaurant,1055,Debit Card,Expense,January,1,Sunday,5
+2025-05-29,Rent,Monthly Rent,13255,Cash,Expense,May,5,Thursday,29
+2025-02-27,Rent,Monthly Rent,16979,Credit Card,Expense,February,2,Thursday,27
+2025-08-03,Entertainment,Movie,1303,Debit Card,Expense,August,8,Sunday,3
+2025-10-13,Travel,Uber,2481,Debit Card,Expense,October,10,Monday,13
+2025-02-05,Education,Online Course,4183,Net Banking,Expense,February,2,Wednesday,5
+2025-10-30,Bills,Electricity,2734,Upi,Expense,October,10,Thursday,30
+2025-06-07,Health,Checkup,2865,Upi,Expense,June,6,Saturday,7
+2025-05-25,Health,Checkup,3283,Debit Card,Expense,May,5,Sunday,25
+2025-05-24,Education,Exam Fees,2862,Net Banking,Expense,May,5,Saturday,24
+2025-01-05,Health,Checkup,4925,Debit Card,Expense,January,1,Sunday,5
+2025-11-17,Education,Exam Fees,663,Upi,Expense,November,11,Monday,17
+2025-08-19,Entertainment,Netflix,1257,Upi,Expense,August,8,Tuesday,19
+2025-02-07,Bills,Water Bill,2907,Debit Card,Expense,February,2,Friday,7
+2025-05-31,Travel,Metro,560,Cash,Expense,May,5,Saturday,31
+2025-12-07,Bills,Internet,2808,Cash,Expense,December,12,Sunday,7
+2025-11-27,Rent,Monthly Rent,11496,Credit Card,Expense,November,11,Thursday,27
+2025-07-15,Shopping,Shoes,2189,Cash,Expense,July,7,Tuesday,15
+2025-05-23,Health,Doctor Visit,1642,Debit Card,Expense,May,5,Friday,23
+2025-01-12,Bills,Water Bill,4985,Upi,Expense,January,1,Sunday,12
+2025-10-18,Travel,Train,1532,Cash,Expense,October,10,Saturday,18
+2025-03-08,Entertainment,Movie,283,Debit Card,Expense,March,3,Saturday,8
+2025-06-12,Entertainment,Netflix,548,Cash,Expense,June,6,Thursday,12
+2025-07-25,Rent,Monthly Rent,13225,Debit Card,Expense,July,7,Friday,25
+2025-10-08,Travel,Train,1640,Net Banking,Expense,October,10,Wednesday,8
+2025-04-05,Entertainment,Netflix,313,Upi,Expense,April,4,Saturday,5
+2025-08-26,Entertainment,Gaming,971,Net Banking,Expense,August,8,Tuesday,26
+2025-01-25,Shopping,Accessories,3030,Net Banking,Expense,January,1,Saturday,25
+2025-01-25,Bills,Internet,3364,Debit Card,Expense,January,1,Saturday,25
+2025-04-06,Bills,Water Bill,4623,Debit Card,Expense,April,4,Sunday,6
+2025-01-20,Bills,Mobile Recharge,1245,Cash,Expense,January,1,Monday,20
+2025-06-09,Bills,Water Bill,2894,Net Banking,Expense,June,6,Monday,9
+2025-05-10,Rent,Monthly Rent,13349,Debit Card,Expense,May,5,Saturday,10
+2025-09-23,Health,Gym,2153,Upi,Expense,September,9,Tuesday,23
+2025-09-10,Travel,Bus,769,Upi,Expense,September,9,Wednesday,10
+2025-04-09,Health,Gym,4176,Net Banking,Expense,April,4,Wednesday,9
+2025-09-20,Food,Restaurant,289,Debit Card,Expense,September,9,Saturday,20
+2025-04-13,Food,Restaurant,1895,Upi,Expense,April,4,Sunday,13
+2025-11-04,Bills,Mobile Recharge,1803,Net Banking,Expense,November,11,Tuesday,4
+2025-08-19,Shopping,Electronics,4719,Cash,Expense,August,8,Tuesday,19
+2025-01-07,Health,Medicine,967,Credit Card,Expense,January,1,Tuesday,7
+2025-08-17,Shopping,Shoes,2049,Net Banking,Expense,August,8,Sunday,17
+2025-07-02,Entertainment,Netflix,659,Cash,Expense,July,7,Wednesday,2
+2025-09-03,Entertainment,Concert,2602,Net Banking,Expense,September,9,Wednesday,3
+2025-03-06,Travel,Train,1991,Net Banking,Expense,March,3,Thursday,6
+2025-08-01,Bills,Internet,641,Net Banking,Expense,August,8,Friday,1
+2025-06-09,Travel,Metro,252,Debit Card,Expense,June,6,Monday,9
+2025-07-07,Food,Cafe,596,Credit Card,Expense,July,7,Monday,7
+2025-09-13,Health,Medicine,2555,Net Banking,Expense,September,9,Saturday,13
+2025-02-21,Travel,Fuel,625,Debit Card,Expense,February,2,Friday,21
+2025-08-09,Travel,Bus,1848,Debit Card,Expense,August,8,Saturday,9
+2025-01-21,Bills,Internet,3001,Cash,Expense,January,1,Tuesday,21
+2025-07-11,Bills,Electricity,4600,Upi,Expense,July,7,Friday,11
+2025-05-09,Education,Books,724,Cash,Expense,May,5,Friday,9
+2025-04-07,Shopping,Electronics,6672,Cash,Expense,April,4,Monday,7
+2025-10-04,Travel,Train,2359,Debit Card,Expense,October,10,Saturday,4
+2025-08-02,Rent,Monthly Rent,9775,Upi,Expense,August,8,Saturday,2
+2025-12-10,Health,Medicine,4126,Net Banking,Expense,December,12,Wednesday,10
+2025-03-28,Rent,Monthly Rent,16083,Net Banking,Expense,March,3,Friday,28
+2025-03-28,Education,Books,3571,Credit Card,Expense,March,3,Friday,28
+2025-06-01,Food,Snacks,507,Upi,Expense,June,6,Sunday,1
+2025-11-10,Bills,Water Bill,4727,Debit Card,Expense,November,11,Monday,10
+2025-07-30,Rent,Monthly Rent,13531,Credit Card,Expense,July,7,Wednesday,30
+2025-09-18,Shopping,Accessories,4062,Net Banking,Expense,September,9,Thursday,18
+2025-11-16,Entertainment,Movie,2717,Cash,Expense,November,11,Sunday,16
+2025-08-08,Entertainment,Concert,1141,Upi,Expense,August,8,Friday,8
+2025-12-26,Health,Checkup,4039,Upi,Expense,December,12,Friday,26
+2025-02-18,Food,Groceries,1062,Debit Card,Expense,February,2,Tuesday,18
+2025-04-15,Entertainment,Gaming,1763,Upi,Expense,April,4,Tuesday,15
+2025-07-09,Food,Groceries,218,Cash,Expense,July,7,Wednesday,9
+2025-12-13,Travel,Metro,731,Cash,Expense,December,12,Saturday,13
+2025-06-09,Entertainment,Netflix,1866,Debit Card,Expense,June,6,Monday,9
+2025-09-28,Travel,Bus,601,Upi,Expense,September,9,Sunday,28
+2025-06-02,Education,Online Course,2530,Credit Card,Expense,June,6,Monday,2
+2025-04-24,Entertainment,Gaming,3182,Debit Card,Expense,April,4,Thursday,24
+2025-06-21,Entertainment,Gaming,1898,Credit Card,Expense,June,6,Saturday,21
+2025-05-02,Entertainment,Netflix,3085,Upi,Expense,May,5,Friday,2
+2025-01-18,Shopping,Clothes,3490,Net Banking,Expense,January,1,Saturday,18
+2025-05-06,Bills,Internet,3108,Debit Card,Expense,May,5,Tuesday,6
+2025-03-27,Education,Stationery,4651,Credit Card,Expense,March,3,Thursday,27
+2025-01-29,Food,Restaurant,869,Net Banking,Expense,January,1,Wednesday,29
+2025-02-19,Health,Checkup,482,Credit Card,Expense,February,2,Wednesday,19
+2025-10-05,Health,Checkup,660,Credit Card,Expense,October,10,Sunday,5
+2025-07-03,Bills,Electricity,1776,Credit Card,Expense,July,7,Thursday,3
+2025-01-23,Health,Doctor Visit,2266,Net Banking,Expense,January,1,Thursday,23
+2025-10-08,Entertainment,Concert,2305,Net Banking,Expense,October,10,Wednesday,8
+2025-07-05,Health,Checkup,561,Upi,Expense,July,7,Saturday,5
+2025-04-14,Shopping,Clothes,1014,Credit Card,Expense,April,4,Monday,14
+2025-12-20,Education,Exam Fees,5269,Credit Card,Expense,December,12,Saturday,20
+2025-10-29,Food,Groceries,1528,Credit Card,Expense,October,10,Wednesday,29
+2025-01-13,Rent,Monthly Rent,11159,Upi,Expense,January,1,Monday,13
+2025-03-31,Shopping,Electronics,2781,Cash,Expense,March,3,Monday,31
+2025-01-14,Entertainment,Gaming,2406,Upi,Expense,January,1,Tuesday,14
+2025-08-31,Travel,Metro,2714,Credit Card,Expense,August,8,Sunday,31
+2025-04-21,Bills,Internet,2579,Net Banking,Expense,April,4,Monday,21
+2025-01-24,Shopping,Electronics,2429,Credit Card,Expense,January,1,Friday,24
+2025-11-06,Travel,Metro,1572,Net Banking,Expense,November,11,Thursday,6
+2025-02-26,Travel,Fuel,267,Net Banking,Expense,February,2,Wednesday,26
+2025-03-12,Shopping,Clothes,3690,Debit Card,Expense,March,3,Wednesday,12
+2025-08-04,Bills,Internet,3986,Net Banking,Expense,August,8,Monday,4
+2025-09-11,Education,Online Course,5474,Cash,Expense,September,9,Thursday,11
+2025-06-08,Entertainment,Movie,2088,Debit Card,Expense,June,6,Sunday,8
+2025-11-15,Shopping,Accessories,4388,Credit Card,Expense,November,11,Saturday,15
+2025-03-17,Entertainment,Gaming,1282,Cash,Expense,March,3,Monday,17
+2025-12-22,Entertainment,Netflix,3124,Credit Card,Expense,December,12,Monday,22
+2025-12-16,Education,Books,5135,Upi,Expense,December,12,Tuesday,16
+2025-11-15,Health,Medicine,1369,Debit Card,Expense,November,11,Saturday,15
+2025-09-08,Food,Cafe,575,Credit Card,Expense,September,9,Monday,8
+2025-10-28,Food,Restaurant,1241,Upi,Expense,October,10,Tuesday,28
+2025-08-28,Food,Restaurant,759,Credit Card,Expense,August,8,Thursday,28
+2025-05-04,Health,Doctor Visit,2325,Credit Card,Expense,May,5,Sunday,4
+2025-11-21,Health,Medicine,4897,Upi,Expense,November,11,Friday,21
+2025-02-19,Shopping,Clothes,637,Credit Card,Expense,February,2,Wednesday,19
+2025-12-16,Bills,Mobile Recharge,4096,Net Banking,Expense,December,12,Tuesday,16
+2025-02-20,Entertainment,Netflix,2050,Net Banking,Expense,February,2,Thursday,20
+2025-02-04,Rent,Monthly Rent,10449,Cash,Expense,February,2,Tuesday,4
+2025-02-18,Rent,Monthly Rent,16999,Net Banking,Expense,February,2,Tuesday,18
+2025-03-11,Travel,Metro,2483,Cash,Expense,March,3,Tuesday,11
+2025-05-09,Shopping,Shoes,5605,Upi,Expense,May,5,Friday,9
+2025-07-01,Shopping,Shoes,3356,Debit Card,Expense,July,7,Tuesday,1
+2025-06-01,Shopping,Electronics,2119,Upi,Expense,June,6,Sunday,1
+2025-12-30,Shopping,Clothes,1931,Cash,Expense,December,12,Tuesday,30
+2025-06-12,Entertainment,Movie,1393,Debit Card,Expense,June,6,Thursday,12
+2025-12-02,Entertainment,Gaming,1055,Cash,Expense,December,12,Tuesday,2
+2025-02-13,Food,Snacks,681,Upi,Expense,February,2,Thursday,13
+2025-04-17,Bills,Water Bill,2119,Debit Card,Expense,April,4,Thursday,17
+2025-01-21,Travel,Train,954,Debit Card,Expense,January,1,Tuesday,21
+2025-01-07,Travel,Uber,2090,Cash,Expense,January,1,Tuesday,7
+2025-05-23,Education,Exam Fees,1471,Net Banking,Expense,May,5,Friday,23
+2025-05-22,Travel,Train,2619,Upi,Expense,May,5,Thursday,22
+2025-05-11,Bills,Internet,4052,Cash,Expense,May,5,Sunday,11
+2025-12-11,Bills,Water Bill,2752,Net Banking,Expense,December,12,Thursday,11
+2025-06-10,Education,Exam Fees,724,Cash,Expense,June,6,Tuesday,10
+2025-11-23,Bills,Water Bill,1294,Upi,Expense,November,11,Sunday,23
+2025-12-20,Food,Snacks,672,Debit Card,Expense,December,12,Saturday,20
+2025-03-27,Travel,Bus,1784,Upi,Expense,March,3,Thursday,27
+2025-07-17,Food,Groceries,1065,Cash,Expense,July,7,Thursday,17
+2025-01-05,Food,Groceries,952,Cash,Expense,January,1,Sunday,5
+2025-03-07,Entertainment,Gaming,1230,Cash,Expense,March,3,Friday,7
+2025-06-16,Travel,Bus,716,Debit Card,Expense,June,6,Monday,16
+2025-02-28,Education,Stationery,5713,Cash,Expense,February,2,Friday,28
+2025-08-31,Rent,Monthly Rent,10727,Upi,Expense,August,8,Sunday,31
+2025-01-20,Education,Exam Fees,2624,Cash,Expense,January,1,Monday,20
+2025-08-01,Health,Checkup,2991,Debit Card,Expense,August,8,Friday,1
+2025-06-17,Shopping,Shoes,3548,Cash,Expense,June,6,Tuesday,17
+2025-03-07,Shopping,Shoes,5476,Upi,Expense,March,3,Friday,7
+2025-02-13,Education,Online Course,4270,Upi,Expense,February,2,Thursday,13
+2025-09-19,Travel,Fuel,2354,Debit Card,Expense,September,9,Friday,19
+2025-06-27,Health,Medicine,2626,Credit Card,Expense,June,6,Friday,27
+2025-11-03,Rent,Monthly Rent,15852,Credit Card,Expense,November,11,Monday,3
+2025-01-08,Education,Exam Fees,3957,Debit Card,Expense,January,1,Wednesday,8
+2025-03-26,Shopping,Clothes,2711,Upi,Expense,March,3,Wednesday,26
+2025-04-14,Health,Gym,2485,Cash,Expense,April,4,Monday,14
+2025-09-25,Travel,Fuel,547,Cash,Expense,September,9,Thursday,25
+2025-09-16,Health,Checkup,3124,Credit Card,Expense,September,9,Tuesday,16
+2025-08-08,Travel,Bus,119,Upi,Expense,August,8,Friday,8
+2025-06-25,Health,Checkup,812,Credit Card,Expense,June,6,Wednesday,25
+2025-09-03,Bills,Water Bill,3413,Credit Card,Expense,September,9,Wednesday,3
+2025-10-29,Education,Books,5943,Upi,Expense,October,10,Wednesday,29
+2025-01-01,Salary,Monthly Salary,50000,Bank Transfer,Income,January,1,Wednesday,1
+2025-02-01,Salary,Monthly Salary,50000,Bank Transfer,Income,February,2,Saturday,1
+2025-03-01,Salary,Monthly Salary,50000,Bank Transfer,Income,March,3,Saturday,1
+2025-04-01,Salary,Monthly Salary,50000,Bank Transfer,Income,April,4,Tuesday,1
+2025-05-01,Salary,Monthly Salary,50000,Bank Transfer,Income,May,5,Thursday,1
+2025-06-01,Salary,Monthly Salary,50000,Bank Transfer,Income,June,6,Sunday,1
+2025-07-01,Salary,Monthly Salary,50000,Bank Transfer,Income,July,7,Tuesday,1
+2025-08-01,Salary,Monthly Salary,50000,Bank Transfer,Income,August,8,Friday,1
+2025-09-01,Salary,Monthly Salary,50000,Bank Transfer,Income,September,9,Monday,1
+2025-10-01,Salary,Monthly Salary,50000,Bank Transfer,Income,October,10,Wednesday,1
+2025-11-01,Salary,Monthly Salary,50000,Bank Transfer,Income,November,11,Saturday,1
+2025-12-01,Salary,Monthly Salary,50000,Bank Transfer,Income,December,12,Monday,1

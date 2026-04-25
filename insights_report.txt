@@ -1,0 +1,28 @@
+
+EXPENSE INTELLIGENCE REPORT
+
+Total Income: ₹600,000
+Total Expense: ₹2,238,684
+Balance: ₹-1,638,684
+Expense Ratio: 373.11%
+
+Top Spending Category: Rent
+Top Category Amount: ₹866,872
+
+Average Monthly Expense: ₹186,557
+Highest Spending Month Number: 4
+Lowest Spending Month Number: 7
+
+Key Insights:
+1. Rent is the highest spending category.
+2. Total expense is ₹2,238,684 against income of ₹600,000.
+3. Current balance is ₹-1,638,684.
+4. Expense ratio is 373.11%.
+5. Month 4 had the highest spending.
+
+Recommendations:
+1. Set a monthly budget for Rent.
+2. Track fixed expenses like rent separately.
+3. Reduce non-essential spending if expense ratio is above 80%.
+4. Monitor payment methods to avoid overspending through cards.
+5. Review monthly trends before planning the next month’s budget.
